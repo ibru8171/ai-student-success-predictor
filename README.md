@@ -2,7 +2,9 @@
 
 > Early-warning system for schools and colleges: flags students at risk of failing early in the term and writes a support plan for each one.
 
-![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red) ![Claude](https://img.shields.io/badge/LLM-Claude-orange) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+[![tests](https://github.com/ibru8171/ai-student-success-predictor/actions/workflows/tests.yml/badge.svg)](https://github.com/ibru8171/ai-student-success-predictor/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red) ![Claude](https://img.shields.io/badge/LLM-Claude-orange) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+![🎓 AI Student Success Predictor screenshot](docs/screenshot.png)
 
 ## The problem it solves
 
